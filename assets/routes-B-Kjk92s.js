@@ -1,0 +1,1 @@
+import{o as e}from"./matchContext-BADaryNo.js";import{i as t}from"./cms-queries-B9-e6RTk.js";import{t as n}from"./useSuspenseQuery-tZ8WdX5L.js";import{t as r}from"./medical-site-CfZ2dqTK.js";import{o as i}from"./site-extras-BU6vtynT.js";var a=e();function o(){let{data:e}=n(t);return(0,a.jsx)(i,{content:e.content,children:(0,a.jsx)(r,{})})}export{o as component};

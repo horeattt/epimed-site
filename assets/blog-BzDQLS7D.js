@@ -1,0 +1,1 @@
+import{o as e}from"./matchContext-BADaryNo.js";import{t}from"./index-ByVdb84Y.js";var n=e(),r=()=>(0,n.jsx)(t,{});export{r as component};
